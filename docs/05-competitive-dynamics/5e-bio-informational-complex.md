@@ -12,11 +12,11 @@ emoji: "⚙️"
 
 A monastic order can outlive every monk who founded it. Its rule survives because people teach it, organize their days around it, interpret exceptions, and train successors. For some of them, losing the ability to live by that rule would change who they understand themselves to be. What exactly persists when the people change? What, in turn, are those people defending?
 
-The **Social Protocell Hypothesis** (SPH) offers a starting point. Andersson and Törnberg (2019) propose that early hominin communities kept traditions together long enough for interdependencies to evolve. When a community grew and split, both daughter communities could inherit much of the same organization. If differences in that organization affected which communities left descendants, selection could act on whole combinations of practices. Andersson and Czárán (2023) demonstrated this possibility in a simulation. The historical account remains a hypothesis.
+The **Social Protocell Hypothesis** (SPH) offers a starting point. [Andersson and Törnberg (2019)](https://doi.org/10.1007/s13752-018-0313-y) propose that early hominin communities kept traditions together long enough for interdependencies to evolve. When a community split, both daughter communities could inherit much of its organization. If differences in that organization affected which communities left descendants, selection could act on whole combinations of practices. [Andersson and Czárán (2023)](https://doi.org/10.1098/rstb.2021.0416) demonstrated this possibility in a simulation. The historical account remains a hypothesis.
 
 ## **5.e.1. Concise Characterization**
 
-Davison et al. (2021) distinguish the cultural system from its carriers in their glossary and discussion of boundaries. Andersson and Tennie (2023, pp. 10–14) clarify which of these entities they propose as the unit of selection.
+[Davison et al. (2021)](https://doi.org/10.1007/s13752-021-00382-x) distinguish the cultural system from its carriers. [Andersson and Tennie (2023, pp. 10–14)](https://doi.org/10.1057/s41599-023-01878-6) propose the cultural system as the unit of selection.
 
 | SPH term | What it describes | Closest counterpart here |
 | --- | --- | --- |
@@ -37,10 +37,10 @@ The unit of analysis includes both sides of the [host–information relationship
 
 Start with a practice, a population, and a time window. Map two sets of relationships.
 
-- **Between components.** Which beliefs, skills, rules, and routines depend on one another? Novices need instruction before they can teach the rule. A graph of these dependencies describes the organization of the information system (Buskell et al., 2019).
-- **Between people and components.** Who knows, performs, funds, teaches, or revises each practice? Quayle (2025) links people to the attitudes they express. Extending that approach to distinct roles lets us ask whether ten people who endorse a rule could replace the one person who knows how to teach it.
+- **Between components.** Which beliefs, skills, rules, and routines depend on one another? Novices need instruction before they can teach the rule. A graph can represent these dependencies ([Buskell et al., 2019](https://doi.org/10.1057/s41599-019-0343-5)).
+- **Between people and components.** Who knows, performs, funds, teaches, or revises each practice? [Quayle (2025)](https://doi.org/10.1080/10463283.2025.2514433) links people to the attitudes they express. Extend that model to roles. Could ten people who endorse a rule replace the one person who can teach it?
 
-The biological substrate supplies attention, memory, judgment, and action. It also biases what people learn and retain. In turn, earlier participants leave novices a schedule, a curriculum, and a social environment that shape what they learn. This is a form of cultural niche construction. A further claim about **gene–culture coevolution** requires a link to genetic evolution, beyond evidence that training changes behavior (Laland et al., 2001).
+Human biology supplies attention, memory, judgment, and action. It biases what people learn and retain. Participants also shape how novices learn through schedules, curricula, and social norms. This is cultural niche construction. **Gene–culture coevolution** additionally requires a link to genetic evolution ([Laland et al., 2001](https://doi.org/10.1046/j.1420-9101.2001.00262.x)).
 
 Use [cognitive dominance](../glossary/C.md#cognitive-dominance), resource allocation, and protective reactions as clues. Check whether people identify with the practice, what they give up to sustain it, and what happens when contributions stop. Paid work, coercion, material danger, and ordinary concern for others can each explain costly participation. A strong reaction alone cannot identify its cause.
 
@@ -60,7 +60,7 @@ Record skipped, reversed, and simultaneous phases. A teacher can transmit a prac
 
 ## **5.e.4. Functional Spectrum**
 
-Davison et al. (2021) propose an obligate mutualism between humans and socionts in the ancestral case. Andersson and Tennie (2023) also describe how that relationship could reduce an individual member's reproductive success. A benefit at one scale can coexist with harm at another.
+[Davison et al. (2021)](https://doi.org/10.1007/s13752-021-00382-x) propose an obligate mutualism between humans and socionts in the ancestral case. [Andersson and Tennie (2023)](https://doi.org/10.1057/s41599-023-01878-6) explain how it could still reduce an individual's reproductive success. A benefit at one scale can coexist with harm at another.
 
 Here the labels describe the effect on **specified hosts over a stated period**, relative to a plausible alternative such as leaving the order. Track the pattern's persistence separately from host welfare.
 
@@ -74,7 +74,7 @@ Record mixed or uncertain effects explicitly. A demanding practice may give seni
 
 Consider a monk who also belongs to a medical profession. Both systems draw on the same person's time and skills. They train successors through different institutions, answer to different authorities, and can survive the loss of different connections.
 
-In the ancestral SPH account a person typically depended on one sociont. Davison et al. (2021) explicitly caution that later societies may resemble ecosystems. **Overlapping BICs** are a proposal for analyzing that situation. Trace which relationships sustain each practice, allowing the same person to contribute to several systems to different degrees. A religious order can recruit across many communities without carrying the rest of any community's culture with it.
+In the ancestral SPH account a person typically depended on one sociont ([Andersson and Tennie, 2023, p. 14](https://doi.org/10.1057/s41599-023-01878-6)). [Davison et al. (2021)](https://doi.org/10.1007/s13752-021-00382-x) caution that later societies may resemble ecosystems. **Overlapping BICs** are a proposal for analyzing that situation. Trace which relationships sustain each practice, allowing the same person to contribute to several systems to different degrees. A religious order can recruit across many communities without carrying the rest of any community's culture with it.
 
 The critical case is a conflict. Suppose a hospital changes its work schedule and the monk can no longer teach novices. Does someone else take over? Does teaching move to another house? Does the practice lapse while medical training continues? These outcomes tell us more about the boundaries of the two systems than a list of shared members does.
 
@@ -93,7 +93,7 @@ A record of coordinated correction supports a claim about collective agency to t
 
 ## **5.e.7. Theoretical Implications and Hypotheses**
 
-**Whose continuity matters to whom?** Identity fusion research examines how people come to experience a group, value, or cause as part of themselves and act on its behalf at personal cost (Swann et al., 2024). The BIC hypothesis connects this individual mechanism to the persistence of a particular organization across people.
+**Whose continuity matters to whom?** Identity fusion research examines how people come to experience a group, value, or cause as part of themselves and act on its behalf at personal cost ([Swann et al., 2024](https://doi.org/10.1016/bs.aesp.2024.03.003)). The BIC hypothesis links this mechanism to the persistence of a shared practice.
 
 A threat to a practice may engage a participant's own motives for self-preservation. The resulting actions might restore a missing function elsewhere in the network, even if nobody knows the entire system. The stronger conjecture is that these commitments trace a distributed boundary of the self. One way to estimate it is to track, for each person and practice, the probability of voluntary repair when the person has an opportunity to help. Both estimates can be high for the same person. This measures a pattern of action. Whether it reflects identity is a further test. See [Section 6.d](../06-influence-collective-consciousness/6d-implications-identity.md) for the experience of overlapping identities.
 
@@ -112,7 +112,7 @@ Use the [operationalization template](../operationalization-template.md) to reco
 
 **When does the whole evolve as a unit?** Specify the proposed parent, descendants, inherited differences, and measure of reproductive success. For example, trace whether daughter houses inherit different training arrangements and whether those differences predict how many viable houses they in turn establish. Check for independent copying between houses, common funding, and central direction. Evidence that one house survived or gained recruits establishes neither descent nor selection among houses.
 
-This distinction matters even for the SPH. Nejad Kourki (2025) questions whether cultural systems and social groups can be identified as reproducing individuals. If the evidence tracks only transmission of a practice, keep the claim at that level. An information-theoretic measure of persistence (Krakauer et al., 2020) answers a different question from evidence of descent.
+[Nejad Kourki (2025)](https://doi.org/10.1017/ehs.2025.10021) asks whether cultural systems or social groups qualify as reproducing individuals. If the evidence tracks only transmission of a practice, keep the claim at that level. An information-theoretic measure of persistence ([Krakauer et al., 2020](https://doi.org/10.1007/s12064-020-00313-7)) answers a different question from evidence of descent.
 
 ## **5.e.9. Foundations and Further Reading**
 

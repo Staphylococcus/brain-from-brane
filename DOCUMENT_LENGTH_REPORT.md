@@ -6,7 +6,7 @@ Character length warning threshold: `15000` characters.
 ## Summary
 
 - **Total files scanned**: 99
-- **Total characters in all documents**: 768843
+- **Total characters in all documents**: 769161
 - **Files exceeding warning threshold (15000 chars)**: 16
 
 ## Document Details
@@ -29,8 +29,8 @@ Character length warning threshold: `15000` characters.
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d5-meta-ethical-competition.md` | 15768 | ⚠️ YES |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d7-comparative-analysis.md` | 15763 | ⚠️ YES |
 | `docs/04-information-systems/4a-material-organization-dynamics/4a5-empirical-predictions.md` | 15501 | ⚠️ YES |
+| `docs/05-competitive-dynamics/5e-bio-informational-complex.md` | 14907 | ✅ No |
 | `docs/06-influence-collective-consciousness/6-influence-collective-consciousness.md` | 14665 | ✅ No |
-| `docs/05-competitive-dynamics/5e-bio-informational-complex.md` | 14634 | ✅ No |
 | `docs/04-information-systems/4a-material-organization-dynamics/4a2-passive-structural-influence.md` | 13734 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a25-thermodynamic-bridge.md` | 13716 | ✅ No |
 | `docs/03-agents-as-information-processors/3-agents-as-information-processors.md` | 13333 | ✅ No |
@@ -64,7 +64,7 @@ Character length warning threshold: `15000` characters.
 | `docs/01-pattern-realism/1a-pathway-emergence/1a4-developing-semantics.md` | 6440 | ✅ No |
 | `docs/03-agents-as-information-processors/3b-broader-agency-reciprocal-dynamics.md` | 6245 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a1-foundation.md` | 6013 | ✅ No |
-| `docs/05-competitive-dynamics/5-competitive-dynamics.md` | 5407 | ✅ No |
+| `docs/05-competitive-dynamics/5-competitive-dynamics.md` | 5452 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a-pathway-emergence.md` | 4999 | ✅ No |
 | `docs/04-information-systems/4b-emergent-stability-longevity/4b3-stability-patterns-across-types.md` | 4899 | ✅ No |
 | `docs/02-oneness-interconnectedness/2d-embodied-extensions-integration.md` | 4817 | ✅ No |
@@ -115,4 +115,4 @@ Character length warning threshold: `15000` characters.
 
 ---
 
-*Report generated on: 2026-12-26 18:18:26*
+*Report generated on: 2026-12-26 18:22:19*

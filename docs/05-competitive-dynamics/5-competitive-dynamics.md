@@ -52,6 +52,6 @@ The competitive framework raises profound ethical questions about harm, autonomy
 ## 5.e The Bio-Informational Complex (BIC)
 
 *The coupled entity formed when information systems and host agents co-adapt.*
-Drawing on the Social Protocell Hypothesis, this section distinguishes an information system, its biological hosts, and the relationship between them. It examines how overlapping systems compete for the same people's time and loyalty. It also asks what evidence would justify treating a coupled system as a unit of selection.
+Drawing on the [Social Protocell Hypothesis](https://doi.org/10.1007/s13752-018-0313-y), this section distinguishes an information system, its biological hosts, and the relationship between them. It examines how overlapping systems compete for the same people's time and loyalty. It also asks what evidence would justify treating a coupled system as a unit of selection.
 
 [Deep dive →](5e-bio-informational-complex.md)
