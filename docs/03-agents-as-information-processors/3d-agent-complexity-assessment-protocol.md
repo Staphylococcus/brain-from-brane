@@ -60,7 +60,7 @@ emoji: "⚙️"
 
 The Agent Complexity Assessment Protocol (ACAP) operationalizes the five theoretical complexity criteria identified in the Brain from Brane ontology framework into a systematic, multi-dimensional measurement instrument that embraces **gradient agency ontology** while maintaining strict adherence to the developmental pathways described in [Section 1a](../01-pattern-realism/1a-pathway-emergence/1a-pathway-emergence.md). ACAP recognizes that any system exhibiting non-entropic organization of matter/energy/information possesses measurable **organizational agency**, but distinguishes this from **semantic agency** which requires the specific developmental sequence of thermodynamic coupling → autocatalytic networks → autopoietic organization → proto-semantic processing. The protocol serves as a comprehensive mapping instrument for agency across all systems while clearly delineating the emergence of semantic agency through the established pathway emergence framework.
 
-Building on the Bio-Informational Complex (BIC) framework from [Section 5.e](../05-competitive-dynamics/5e-bio-informational-complex.md), ACAP incorporates hybrid bio-informational entities as a distinct category of agency, resolving previous theoretical tensions around host-dependent information systems by treating them as unified composite agents rather than attempting to assess information systems separately from their biological instantiation.
+For a Bio-Informational Complex (BIC), compare what individual participants can do with what they can do together. [Section 5.e](../05-competitive-dynamics/5e-bio-informational-complex.md) distinguishes reciprocal dependence from evidence of collective agency or selection.
 
 ## Identifying Characteristics
 
@@ -257,7 +257,7 @@ Information systems transition from pure organizational agency to agent-mediated
 
 ### Bio-Informational Complex Assessment
 
-Bio-Informational Complexes (BICs) represent a unique category of agency requiring specialized assessment approaches that account for their hybrid nature as dynamically coupled biological-informational systems. Drawing from [Section 5.e](../05-competitive-dynamics/5e-bio-informational-complex.md), BIC assessment involves evaluating the composite entity rather than separating host and information system components.
+For each proposed [BIC](../05-competitive-dynamics/5e-bio-informational-complex.md), identify the hosts and practices under study. Attribute a capacity to the coupled system only when the evidence supports it. A participant’s self-awareness alone tells us little about the group’s ability to model its own behavior.
 
 #### BIC-Specific Scoring Considerations
 
@@ -298,7 +298,7 @@ Bio-Informational Complexes (BICs) represent a unique category of agency requiri
 
 #### BIC Developmental Phase Assessment
 
-BICs should be assessed relative to their developmental phase, as defined in Section 5.e.3:
+These proposed patterns apply to a participant’s relationship with a practice (§5.e.3). Record phases that coexist or occur out of order. Exposure and adoption can precede formation of a BIC.
 
 BIC developmental phases
 

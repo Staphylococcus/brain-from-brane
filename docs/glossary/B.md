@@ -12,4 +12,4 @@ Dynamic interaction patterns where host actions provide data that enables inform
 
 ## Bio-Informational Complex (BIC)
 
-A stable relationship between biological agents and structurally-stabilized information systems characterized by mutual benefit, identity integration, and co-evolutionary development. BICs develop through a five-phase sequence: Exposure → Adoption → Lock-In → Propagation → Drift/Breakdown, representing a new category of agency emerging from human-information system coupling.
+A persistent coupling in which one or more biological hosts devote substantial resources to maintaining or transmitting an information system and come to depend on its continuation for their sense of self and well-being. Hosts can participate in several such systems. Effects on any given host may be beneficial, neutral, or harmful. [Section 5.e](../05-competitive-dynamics/5e-bio-informational-complex.md) distinguishes this relationship from the stronger claim that the whole evolves as a unit.

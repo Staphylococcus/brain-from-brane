@@ -92,7 +92,7 @@ Information systems achieve conscious stabilization within individual awareness 
 
 #### **Stage 2: Behavioral Translation**
 
-**Adopted structural templates** drive behavioral changes through **BIC formation dynamics** following the established five-phase sequence ([Exposure → Adoption → Lock-In → Propagation → Drift/Breakdown](../05-competitive-dynamics/5e-bio-informational-complex.md#5e3-developmental-trajectory)):
+**Adopted structural templates** can change behavior as people engage with them. The proposed phases of [Exposure → Adoption → Lock-In → Propagation → Drift/Breakdown](../05-competitive-dynamics/5e-bio-informational-complex.md#5e3-developmental-trajectory) describe one possible path.
 
 **Individual Behavioral Modification:**
 
@@ -287,7 +287,7 @@ Measurable signatures of conscious cognitive mediation:
 
 **BIC Formation Patterns:**
 
-- Resource allocation changes following the five-phase BIC development sequence
+- Changes in resource allocation across the proposed BIC phases, including departures from the predicted sequence
 - Protective reaction patterns when information systems are challenged
 - Identity integration showing characteristic human psychological attachment mechanisms
 - Social relationship reorganization around information system content
