@@ -6,23 +6,22 @@ Character length warning threshold: `15000` characters.
 ## Summary
 
 - **Total files scanned**: 99
-- **Total characters in all documents**: 774076
-- **Files exceeding warning threshold (15000 chars)**: 18
+- **Total characters in all documents**: 769161
+- **Files exceeding warning threshold (15000 chars)**: 16
 
 ## Document Details
 
 | File Path | Character Count | Warning |
 |---|---|---|
-| `docs/03-agents-as-information-processors/3d-agent-complexity-assessment-protocol.md` | 33464 | ⚠️ YES |
+| `docs/03-agents-as-information-processors/3d-agent-complexity-assessment-protocol.md` | 33284 | ⚠️ YES |
 | `docs/04-information-systems/4c-evolutionary-dynamics.md` | 27319 | ⚠️ YES |
 | `docs/04-information-systems/4d-host-information-interactions.md` | 25974 | ⚠️ YES |
 | `docs/04-information-systems/4b-emergent-stability-longevity/4b1-mechanisms-emergent-stability.md` | 25836 | ⚠️ YES |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d8-practical-applications.md` | 21763 | ⚠️ YES |
-| `docs/06-influence-collective-consciousness/6a-mechanisms-influence-reality.md` | 21373 | ⚠️ YES |
+| `docs/06-influence-collective-consciousness/6a-mechanisms-influence-reality.md` | 21397 | ⚠️ YES |
 | `docs/03-agents-as-information-processors/3c-ai-emergent-agent.md` | 20132 | ⚠️ YES |
+| `docs/operationalization-template.md` | 19801 | ⚠️ YES |
 | `docs/02-oneness-interconnectedness/2-oneness-interconnectedness.md` | 19702 | ⚠️ YES |
-| `docs/operationalization-template.md` | 19002 | ⚠️ YES |
-| `docs/05-competitive-dynamics/5e-bio-informational-complex.md` | 18936 | ⚠️ YES |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d2-self-stabilizing-patterns.md` | 18778 | ⚠️ YES |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d10-framework-implications.md` | 17868 | ⚠️ YES |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d9-managing-competition.md` | 17792 | ⚠️ YES |
@@ -30,7 +29,8 @@ Character length warning threshold: `15000` characters.
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d5-meta-ethical-competition.md` | 15768 | ⚠️ YES |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d7-comparative-analysis.md` | 15763 | ⚠️ YES |
 | `docs/04-information-systems/4a-material-organization-dynamics/4a5-empirical-predictions.md` | 15501 | ⚠️ YES |
-| `docs/06-influence-collective-consciousness/6-influence-collective-consciousness.md` | 15337 | ⚠️ YES |
+| `docs/05-competitive-dynamics/5e-bio-informational-complex.md` | 14907 | ✅ No |
+| `docs/06-influence-collective-consciousness/6-influence-collective-consciousness.md` | 14665 | ✅ No |
 | `docs/04-information-systems/4a-material-organization-dynamics/4a2-passive-structural-influence.md` | 13734 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a25-thermodynamic-bridge.md` | 13716 | ✅ No |
 | `docs/03-agents-as-information-processors/3-agents-as-information-processors.md` | 13333 | ✅ No |
@@ -40,7 +40,7 @@ Character length warning threshold: `15000` characters.
 | `docs/04-information-systems/4e-empirical-predictions-falsification.md` | 12735 | ✅ No |
 | `docs/05-competitive-dynamics/5d-ethical-dimensions/5d3-mechanisms-competition.md` | 11451 | ✅ No |
 | `docs/01-pattern-realism/1-pattern-realism.md` | 10985 | ✅ No |
-| `docs/06-influence-collective-consciousness/6d-implications-identity.md` | 10240 | ✅ No |
+| `docs/06-influence-collective-consciousness/6d-implications-identity.md` | 10158 | ✅ No |
 | `docs/05-competitive-dynamics/5a-mechanisms-competition/5a1-direct-confrontation.md` | 10106 | ✅ No |
 | `docs/05-competitive-dynamics/5a-mechanisms-competition/5a-mechanisms-competition.md` | 9743 | ✅ No |
 | `docs/02-oneness-interconnectedness/2c-pattern-based-boundary-concepts.md` | 8927 | ✅ No |
@@ -62,9 +62,9 @@ Character length warning threshold: `15000` characters.
 | `docs/06-influence-collective-consciousness/6b-redrawing-borders-collective-consciousness.md` | 6536 | ✅ No |
 | `docs/05-competitive-dynamics/5a-mechanisms-competition/5a3-niche-differentiation.md` | 6489 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a4-developing-semantics.md` | 6440 | ✅ No |
-| `docs/05-competitive-dynamics/5-competitive-dynamics.md` | 6347 | ✅ No |
 | `docs/03-agents-as-information-processors/3b-broader-agency-reciprocal-dynamics.md` | 6245 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a1-foundation.md` | 6013 | ✅ No |
+| `docs/05-competitive-dynamics/5-competitive-dynamics.md` | 5452 | ✅ No |
 | `docs/01-pattern-realism/1a-pathway-emergence/1a-pathway-emergence.md` | 4999 | ✅ No |
 | `docs/04-information-systems/4b-emergent-stability-longevity/4b3-stability-patterns-across-types.md` | 4899 | ✅ No |
 | `docs/02-oneness-interconnectedness/2d-embodied-extensions-integration.md` | 4817 | ✅ No |
@@ -90,9 +90,9 @@ Character length warning threshold: `15000` characters.
 | `docs/glossary/I.md` | 1827 | ✅ No |
 | `docs/glossary/O.md` | 1737 | ✅ No |
 | `docs/08-fluid-reality/8-fluid-reality.md` | 1502 | ✅ No |
+| `docs/glossary/B.md` | 1409 | ✅ No |
 | `docs/glossary/G.md` | 1381 | ✅ No |
 | `docs/glossary/M.md` | 1291 | ✅ No |
-| `docs/glossary/B.md` | 1289 | ✅ No |
 | `docs/glossary/R.md` | 1230 | ✅ No |
 | `docs/07-agentive-dissolution-legacy/7b-dynamic-conditional-persistence.md` | 1191 | ✅ No |
 | `docs/glossary/F.md` | 1144 | ✅ No |
@@ -105,14 +105,14 @@ Character length warning threshold: `15000` characters.
 | `docs/glossary/D.md` | 627 | ✅ No |
 | `docs/glossary/H.md` | 457 | ✅ No |
 | `docs/glossary/Q.md` | 422 | ✅ No |
+| `docs/glossary/K.md` | 257 | ✅ No |
 | `docs/glossary/X.md` | 257 | ✅ No |
 | `docs/glossary/Z.md` | 257 | ✅ No |
-| `docs/glossary/K.md` | 257 | ✅ No |
-| `docs/glossary/J.md` | 257 | ✅ No |
 | `docs/glossary/Y.md` | 257 | ✅ No |
+| `docs/glossary/J.md` | 257 | ✅ No |
 | `docs/glossary/L.md` | 256 | ✅ No |
 | `docs/glossary/_footer.md` | 154 | ✅ No |
 
 ---
 
-*Report generated on: 2026-04-28 19:45:18*
+*Report generated on: 2026-12-26 18:22:19*

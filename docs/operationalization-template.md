@@ -109,6 +109,10 @@ Specialization Pattern: ________________
 
 ### 2.1 BIC Identification Protocol
 
+Use the [two dependencies in Section 5.e](05-competitive-dynamics/5e-bio-informational-complex.md) to interpret this screen. The cutoffs and scores below are illustrative and await validation. High activity alone can reflect paid duties or coercion. Assess identification independently of any later protective reaction you intend to predict.
+
+For each practice, record the observation period, participants, roles, and resources that sustain it. Allow a person to appear in more than one system. Check how each participant’s identity and well-being depend on the practice continuing. Track whether others can restore a lost function after turnover. Assess collective agency and evidence of descent separately.
+
 #### Phase 1: Initial Screening
 
 ```plaintext
@@ -131,12 +135,12 @@ Protective Reaction Check:
 #### Phase 2: BIC Classification
 
 ```plaintext
-Function Type:
+Function Type (per host and period, allow mixed or unknown):
 □ Mutualist BIC (host + information both flourish)
 □ Commensal BIC (neutral impact on host)  
 □ Parasitic BIC (information thrives, host suffers)
 
-Development Phase:
+Development Phase (record all observed, including reversals):
 □ Exposure (initial contact, low commitment)
 □ Adoption (pattern rehearsal, habit formation)
 □ Lock-In (identity reorganization, cognitive immunity)

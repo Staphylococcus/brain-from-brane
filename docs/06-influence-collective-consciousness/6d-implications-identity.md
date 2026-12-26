@@ -33,11 +33,11 @@ Identity coherence therefore depends on a healthy Anchor-to-Jitter ratio: too ma
 
 ## **6.d.2. BIC-Driven Identity Dynamics**
 
-When an external information system fuses with a host to form a **[Bio-Informational Complex](../05-competitive-dynamics/5e-bio-informational-complex.md)**, the BIC's propagation goals begin to **co-opt identity machinery**:
+[Section 5.e](../05-competitive-dynamics/5e-bio-informational-complex.md) builds on the Social Protocell Hypothesis to ask how people maintain a cultural system. Here we consider one possible mechanism. As a practice becomes part of a participant’s sense of self, preserving it may become a personal goal. These are hypotheses about that process.
 
 1. **Template Imprinting (Exposure → Adoption)** – The BIC supplies pre-packaged Anchors (slogans, rituals) that overwrite or nest inside the host's narrative core.
 2. **Cognitive Dominance (Lock-In)** – High-salience Repeaters (notifications, group rituals) crowd out alternative role ensembles, narrowing attentional bandwidth.
-3. **Goal Hybridization** – Host survival goals merge with template propagation goals; the host now defends the BIC as self.
+3. **Goal Hybridization** – A participant may defend a practice at personal cost. To test the proposed connection, measure identification before observing the response and consider competing explanations such as sanctions or a threat to livelihood.
 4. **Schism & Drift (Propagation → Breakdown)** – Divergent Jitter among sub-groups seeds new BIC splinters, each claiming authentic identity.
 
 ### **Spectrum of BIC Identity Outcomes**
@@ -103,7 +103,7 @@ Risks mirror advantages:
 • **Exploit Surface Expansion** – More identity nodes enlarge the attack surface for parasitic BICs.
 
 > **Clarification – Mosaic ≠ BIC (By Default)**  
-> A mosaic identity is *not itself* a distinct **Bio-Informational Complex**; it is a host that maintains several *partial* BIC couplings in parallel. Only when those micro-affiliations begin to interlock—sharing Anchors, reinforcing Repeaters, and winning a dominant share of cognitive resources—does the constellation meet the reciprocal-dependency criteria that would qualify it as a *higher-order or meta-BIC*.  Analysts should therefore track (a) cross-affiliation symbol convergence, (b) joint protective reactions, and (c) shared resource pipelines as early signals of such self-stabilizing behavior.
+> A person can sustain several systems at once. To test whether they also form a larger BIC, trace how the practices depend on one another and whether participants identify with the combination. Shared members, symbols, and funding can all occur without that further integration.
 
 ## **6.d.4. Navigational Literacies & Resilience Strategies**
 
